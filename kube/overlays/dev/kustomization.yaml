@@ -84,3 +84,12 @@ images:
     newTag: latest
   - name: registry.mareanalytica.com/mare-dev/mcp-router-frontend
     newTag: latest
+
+# Temporary dev pause. Remove this block to restore the original replica counts.
+replicas:
+  - name: backend
+    count: 0
+  - name: frontend
+    count: 0
+  - name: db
+    count: 0
